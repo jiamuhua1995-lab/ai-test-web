@@ -51,13 +51,21 @@ MANIFEST_PATH = ROOT / "public" / "data" / "manifest.json"
 
 IMAGE_EXT = {".png", ".jpg", ".jpeg", ".webp", ".bmp"}
 EXCLUDE_DIR_WORDS = ("对比", "compare", "montage")
+ORIGINAL_DIR_WORDS = ("原图", "original", "input", "src", "source")
 
 
 # ───────────────────────── 图片落地 ─────────────────────────
 
 
-def save_image(src: Path, dst_dir: Path, stem: str, encode: str, quality: int) -> Path:
-    if encode == "none":
+def save_image(
+    src: Path,
+    dst_dir: Path,
+    stem: str,
+    encode: str,
+    quality: int,
+    crop: tuple[int, int, int, int] | None = None,
+) -> Path:
+    if encode == "none" and not crop:
         dst = dst_dir / f"{stem}{src.suffix.lower()}"
         shutil.copy2(src, dst)
         return dst
@@ -67,14 +75,53 @@ def save_image(src: Path, dst_dir: Path, stem: str, encode: str, quality: int) -
     except ImportError:
         sys.exit("转码需要 Pillow：pip3 install Pillow（或加 --encode none 直接拷贝）")
 
-    dst = dst_dir / f"{stem}{'.webp' if encode == 'webp' else '.jpg'}"
+    ext = src.suffix.lower() if encode == "none" else (".webp" if encode == "webp" else ".jpg")
+    dst = dst_dir / f"{stem}{ext}"
     with Image.open(src) as im:
         im = im.convert("RGB")
+        if crop:
+            im = im.crop(crop)
         if encode == "webp":
             im.save(dst, "WEBP", quality=quality, method=4)
-        else:
+        elif encode == "jpeg":
             im.save(dst, "JPEG", quality=quality, subsampling=0, optimize=True)
+        else:
+            im.save(dst, "JPEG" if ext in (".jpg", ".jpeg") else "PNG", quality=95)
     return dst
+
+
+def content_box_black(path: Path, thr: int = 6) -> tuple[int, int, int, int] | None:
+    """有些厂商给的输入是「原图贴在最终画布上、四周留黑」，
+    黑边就精确定义了原图在结果里的位置。只从四边向内裁掉整行/整列近黑的填充带，
+    这样图像自身内部的黑色不会被误伤。"""
+    try:
+        import numpy as np  # type: ignore
+        from PIL import Image  # type: ignore
+    except ImportError:
+        print("  需要 numpy + Pillow 才能裁黑边")
+        return None
+
+    a = np.asarray(Image.open(path).convert("RGB"))
+    h, w, _ = a.shape
+    dark_row = (a.max(axis=2) <= thr).all(axis=1)
+    dark_col = (a.max(axis=2) <= thr).all(axis=0)
+
+    top = 0
+    while top < h and dark_row[top]:
+        top += 1
+    bottom = h
+    while bottom > top and dark_row[bottom - 1]:
+        bottom -= 1
+    left = 0
+    while left < w and dark_col[left]:
+        left += 1
+    right = w
+    while right > left and dark_col[right - 1]:
+        right -= 1
+
+    if right - left < 16 or bottom - top < 16:
+        return None
+    return (left, top, right, bottom)
 
 
 def make_thumb(src: Path, dst_dir: Path, width: int = 180) -> Path | None:
@@ -266,6 +313,63 @@ class Job:
         self.tag_extra = tag_extra
 
 
+def jobs_explicit(
+    src: Path,
+    originals_dir: Path,
+    result_dirs: list[tuple[Path, str, str]],
+    tags: dict[str, str],
+    case_prefix: str,
+) -> list[Job]:
+    """显式映射：一个原图目录 + N 个结果目录（每个目录一个模型），按文件名序号配对。
+
+    适用于「input / online / offline」这种同一批图跑多个模型版本的产出。
+    """
+    originals = {p.stem: p for p in list_images(originals_dir)}
+    if not originals:
+        sys.exit(f"{originals_dir} 里没有图片")
+
+    def pad(stem: str) -> str:
+        return f"{int(stem):03d}" if stem.isdigit() else stem
+
+    jobs: list[Job] = []
+    for rd, model_id, model_name in result_dirs:
+        for p in list_images(rd):
+            o = originals.get(p.stem)
+            if not o:
+                print(f"跳过 {rd.name}/{p.name}：原图目录里没有同名文件")
+                continue
+            key = pad(p.stem)
+            tag = tags.get(p.stem) or tags.get(key) or ""
+            jobs.append(
+                Job(
+                    case_id=f"{case_prefix}{key}" if case_prefix else key,
+                    case_name=f"{case_prefix}{key}" if case_prefix else key,
+                    category=tag,
+                    source=f"{src.name}/{p.stem}",
+                    orig=o,
+                    model_id=model_id,
+                    model_name=model_name,
+                    result=p,
+                )
+            )
+    return jobs
+
+
+def load_tag_map(tag_dir: Path, labels: dict[str, str]) -> dict[str, str]:
+    """用目录分组给用例打标签：子目录名 → 标签，目录里的文件名序号 → 归属"""
+    out: dict[str, str] = {}
+    if not tag_dir.is_dir():
+        print(f"标签目录不存在，跳过：{tag_dir}")
+        return out
+    for sub in sorted(tag_dir.iterdir()):
+        if not sub.is_dir() or sub.name.startswith("."):
+            continue
+        label = labels.get(sub.name, sub.name)
+        for p in list_images(sub):
+            out[p.stem] = label
+    return out
+
+
 def jobs_pairs(
     src: Path, orig_dir: Path, result_dir: Path, model_id: str, model_name: str
 ) -> list[Job]:
@@ -397,22 +501,81 @@ def main() -> None:
     )
     ap.add_argument("--layout", choices=["auto", "pairs", "variants"], default="auto")
     ap.add_argument("--limit", type=int, default=0, help="只导前 N 条，用来试水")
+    ap.add_argument(
+        "--originals",
+        default=None,
+        help="显式指定原图子目录名（配合 --result-dir 使用）",
+    )
+    ap.add_argument(
+        "--result-dir",
+        action="append",
+        default=[],
+        metavar="子目录=模型显示名",
+        help="显式指定一个结果目录及其模型名，可重复",
+    )
+    ap.add_argument(
+        "--trim",
+        choices=["none", "black"],
+        default="none",
+        help="black：原图是贴在画布上四周留黑的，裁出真原图并用黑边定出精确 frame",
+    )
+    ap.add_argument("--tag-from", default=None, help="用该目录的子目录分组给用例打标签")
+    ap.add_argument(
+        "--tag-label",
+        action="append",
+        default=[],
+        metavar="目录名=标签",
+        help="给 --tag-from 的子目录名起个好看的标签，可重复",
+    )
+    ap.add_argument("--case-prefix", default="", help="用例 id 前缀，避免跨批次撞号")
     args = ap.parse_args()
 
     src = Path(args.src).expanduser().resolve()
     if not src.is_dir():
         sys.exit(f"找不到目录：{src}")
 
-    layout, orig_dir, result_dirs = detect_layout(src)
-    if args.layout != "auto":
-        layout = args.layout
     model_id = args.model_id or args.model
 
-    print(f"目录结构：{'一对一' if layout == 'pairs' else '多场景'}")
+    if args.result_dir:
+        layout = "explicit"
+        orig_name = args.originals or next(
+            (
+                p.name
+                for p in sorted(src.iterdir())
+                if p.is_dir() and any(w in p.name.lower() for w in ORIGINAL_DIR_WORDS)
+            ),
+            None,
+        )
+        if not orig_name:
+            sys.exit("显式模式需要 --originals 指定原图子目录")
+        orig_dir = src / orig_name
+        result_dirs_x: list[tuple[Path, str, str]] = []
+        for spec in args.result_dir:
+            if "=" not in spec:
+                sys.exit(f"--result-dir 格式应为 子目录=模型显示名，收到：{spec}")
+            sub, display = spec.split("=", 1)
+            result_dirs_x.append((src / sub, f"{model_id}-{sub}", display))
+        result_dirs = [rd for rd, _, _ in result_dirs_x]
+    else:
+        layout, orig_dir, result_dirs = detect_layout(src)
+        if args.layout != "auto":
+            layout = args.layout
+
+    print(f"目录结构：{ {'pairs': '一对一', 'variants': '多场景', 'explicit': '显式映射'}[layout] }")
     print(f"原图目录：{orig_dir.name}")
     print(f"结果目录：{', '.join(p.name for p in result_dirs)}")
 
-    if layout == "pairs":
+    if layout == "explicit":
+        labels = {}
+        for spec in args.tag_label:
+            if "=" in spec:
+                k, v = spec.split("=", 1)
+                labels[k] = v
+        tags = load_tag_map((src / args.tag_from).resolve(), labels) if args.tag_from else {}
+        if args.tag_from:
+            print(f"标签来源：{args.tag_from}（{len(set(tags.values()))} 组，覆盖 {len(tags)} 个 id）")
+        jobs = jobs_explicit(src, orig_dir, result_dirs_x, tags, args.case_prefix)
+    elif layout == "pairs":
         jobs = jobs_pairs(src, orig_dir, result_dirs[0], model_id, args.model)
     else:
         jobs = jobs_variants(orig_dir, result_dirs, model_id, args.model)
@@ -433,12 +596,32 @@ def main() -> None:
         case_dir = CASES_DIR / case_id
         case_dir.mkdir(parents=True, exist_ok=True)
 
+        # 留黑画布：裁出真原图，黑边同时给出精确 frame
+        trim_box = None
+        trim_frame = None
+        if args.trim == "black":
+            canvas = image_size(job.orig)
+            trim_box = content_box_black(job.orig)
+            if trim_box and canvas:
+                cw, ch = canvas
+                l, t, r, b = trim_box
+                trim_frame = [
+                    round(l / cw, 6),
+                    round(t / ch, 6),
+                    round((r - l) / cw, 6),
+                    round((b - t) / ch, 6),
+                ]
+            else:
+                print(f"  {case_id}：没找到黑边，frame 退回 {args.align}")
+
         # 原图：用例已有就不动，避免影响已入库模型的 frame
         if case and case.get("original") and (CASES_DIR.parent / case["original"]).is_file():
             o_rel = case["original"]
             o_path = CASES_DIR.parent / o_rel
         else:
-            o_path = save_image(job.orig, case_dir, "original", "none", args.quality)
+            o_path = save_image(
+                job.orig, case_dir, "original", args.encode, args.quality, crop=trim_box
+            )
             o_rel = f"cases/{case_id}/{o_path.name}"
 
         r_path = save_image(job.result, case_dir, job.model_id, args.encode, args.quality)
@@ -449,7 +632,10 @@ def main() -> None:
             ow, oh = image_size(o_path) or (0, 0)
             rw, rh = image_size(job.result) or (0, 0)
 
-        frame, score = resolve_frame(args.align, o_path, job.result, ow, oh, rw, rh)
+        if trim_frame:
+            frame, score = trim_frame, None
+        else:
+            frame, score = resolve_frame(args.align, o_path, job.result, ow, oh, rw, rh)
 
         entry: dict = {"model": job.model_id, "file": f"cases/{case_id}/{r_path.name}"}
         if frame:

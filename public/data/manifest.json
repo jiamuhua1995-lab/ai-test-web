@@ -24,6 +24,14 @@
       "id": "wanx2.1-D非居中扩图",
       "name": "阿里 D非居中扩图",
       "note": "阿里 wanx2.1-imageedit · 非居中扩图，原图靠右，左侧扩约 1.5 倍"
+    },
+    {
+      "id": "xiaoai-online",
+      "name": "小爱 线上"
+    },
+    {
+      "id": "xiaoai-offline",
+      "name": "小爱 离线"
     }
   ],
   "cases": [
@@ -1742,6 +1750,6210 @@
         }
       ],
       "thumb": "cases/10_风景_影像杂志02-117/_thumb.webp"
+    },
+    {
+      "id": "xa003",
+      "name": "xa003",
+      "category": "小爱·居中扩",
+      "source": "single/3",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa003/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa003/xiaoai-offline.webp",
+          "frame": [
+            0.113636,
+            0.117021,
+            0.772727,
+            0.765957
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa003/xiaoai-online.webp",
+          "frame": [
+            0.113636,
+            0.117021,
+            0.772727,
+            0.765957
+          ]
+        }
+      ],
+      "thumb": "cases/xa003/_thumb.webp"
+    },
+    {
+      "id": "xa004",
+      "name": "xa004",
+      "category": "小爱·居中扩",
+      "source": "single/4",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa004/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa004/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa004/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa004/_thumb.webp"
+    },
+    {
+      "id": "xa005",
+      "name": "xa005",
+      "category": "小爱·非居中扩",
+      "source": "single/5",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa005/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa005/xiaoai-offline.webp",
+          "frame": [
+            0.136364,
+            0.043218,
+            0.784091,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa005/xiaoai-online.webp",
+          "frame": [
+            0.136364,
+            0.043218,
+            0.784091,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa005/_thumb.webp"
+    },
+    {
+      "id": "xa006",
+      "name": "xa006",
+      "category": "小爱·双向扩",
+      "source": "single/6",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa006/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa006/xiaoai-offline.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa006/xiaoai-online.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa006/_thumb.webp"
+    },
+    {
+      "id": "xa007",
+      "name": "xa007",
+      "category": "小爱·居中扩",
+      "source": "single/7",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa007/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa007/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa007/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa007/_thumb.webp"
+    },
+    {
+      "id": "xa008",
+      "name": "xa008",
+      "category": "小爱·双向扩",
+      "source": "single/8",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa008/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa008/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa008/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa008/_thumb.webp"
+    },
+    {
+      "id": "xa009",
+      "name": "xa009",
+      "category": "小爱·双向扩",
+      "source": "single/9",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa009/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa009/xiaoai-offline.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa009/xiaoai-online.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa009/_thumb.webp"
+    },
+    {
+      "id": "xa010",
+      "name": "xa010",
+      "category": "小爱·居中扩",
+      "source": "single/10",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa010/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa010/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa010/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa010/_thumb.webp"
+    },
+    {
+      "id": "xa011",
+      "name": "xa011",
+      "category": "小爱·非居中扩",
+      "source": "single/11",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa011/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa011/xiaoai-offline.webp",
+          "frame": [
+            0.090909,
+            0.259973,
+            0.68608,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa011/xiaoai-online.webp",
+          "frame": [
+            0.090909,
+            0.259973,
+            0.68608,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa011/_thumb.webp"
+    },
+    {
+      "id": "xa012",
+      "name": "xa012",
+      "category": "小爱·非居中扩",
+      "source": "single/12",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa012/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa012/xiaoai-offline.webp",
+          "frame": [
+            0.171875,
+            0.21875,
+            0.6875,
+            0.685505
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa012/xiaoai-online.webp",
+          "frame": [
+            0.171875,
+            0.21875,
+            0.6875,
+            0.685505
+          ]
+        }
+      ],
+      "thumb": "cases/xa012/_thumb.webp"
+    },
+    {
+      "id": "xa013",
+      "name": "xa013",
+      "category": "小爱·非居中扩",
+      "source": "single/13",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa013/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa013/xiaoai-offline.webp",
+          "frame": [
+            0.052557,
+            0.107048,
+            0.788352,
+            0.767952
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa013/xiaoai-online.webp",
+          "frame": [
+            0.052557,
+            0.107048,
+            0.788352,
+            0.767952
+          ]
+        }
+      ],
+      "thumb": "cases/xa013/_thumb.webp"
+    },
+    {
+      "id": "xa014",
+      "name": "xa014",
+      "category": "小爱·双向扩",
+      "source": "single/14",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa014/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa014/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa014/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        }
+      ],
+      "thumb": "cases/xa014/_thumb.webp"
+    },
+    {
+      "id": "xa015",
+      "name": "xa015",
+      "category": "小爱·非居中扩",
+      "source": "single/15",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa015/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa015/xiaoai-offline.webp",
+          "frame": [
+            0.159091,
+            0.079122,
+            0.788352,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa015/xiaoai-online.webp",
+          "frame": [
+            0.159091,
+            0.079122,
+            0.788352,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa015/_thumb.webp"
+    },
+    {
+      "id": "xa016",
+      "name": "xa016",
+      "category": "小爱·双向扩",
+      "source": "single/16",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa016/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa016/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa016/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        }
+      ],
+      "thumb": "cases/xa016/_thumb.webp"
+    },
+    {
+      "id": "xa017",
+      "name": "xa017",
+      "category": "小爱·非居中扩",
+      "source": "single/17",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa017/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa017/xiaoai-offline.webp",
+          "frame": [
+            0.09375,
+            0.133644,
+            0.690341,
+            0.682846
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa017/xiaoai-online.webp",
+          "frame": [
+            0.09375,
+            0.133644,
+            0.690341,
+            0.682846
+          ]
+        }
+      ],
+      "thumb": "cases/xa017/_thumb.webp"
+    },
+    {
+      "id": "xa018",
+      "name": "xa018",
+      "category": "小爱·居中扩",
+      "source": "single/18",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa018/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa018/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa018/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa018/_thumb.webp"
+    },
+    {
+      "id": "xa019",
+      "name": "xa019",
+      "category": "小爱·居中扩",
+      "source": "single/19",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa019/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa019/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa019/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa019/_thumb.webp"
+    },
+    {
+      "id": "xa020",
+      "name": "xa020",
+      "category": "小爱·双向扩",
+      "source": "single/20",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa020/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa020/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.095745,
+            1.0,
+            0.809176
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa020/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.095745,
+            1.0,
+            0.809176
+          ]
+        }
+      ],
+      "thumb": "cases/xa020/_thumb.webp"
+    },
+    {
+      "id": "xa021",
+      "name": "xa021",
+      "category": "小爱·居中扩",
+      "source": "single/21",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa021/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa021/xiaoai-offline.webp",
+          "frame": [
+            0.113636,
+            0.117021,
+            0.772727,
+            0.765957
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa021/xiaoai-online.webp",
+          "frame": [
+            0.113636,
+            0.117021,
+            0.772727,
+            0.765957
+          ]
+        }
+      ],
+      "thumb": "cases/xa021/_thumb.webp"
+    },
+    {
+      "id": "xa022",
+      "name": "xa022",
+      "category": "小爱·居中扩",
+      "source": "single/22",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa022/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa022/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa022/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa022/_thumb.webp"
+    },
+    {
+      "id": "xa023",
+      "name": "xa023",
+      "category": "小爱·非居中扩",
+      "source": "single/23",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa023/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa023/xiaoai-offline.webp",
+          "frame": [
+            0.055398,
+            0.295878,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa023/xiaoai-online.webp",
+          "frame": [
+            0.055398,
+            0.295878,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa023/_thumb.webp"
+    },
+    {
+      "id": "xa024",
+      "name": "xa024",
+      "category": "小爱·居中扩",
+      "source": "single/24",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa024/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa024/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa024/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa024/_thumb.webp"
+    },
+    {
+      "id": "xa025",
+      "name": "xa025",
+      "category": "小爱·居中扩",
+      "source": "single/25",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa025/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa025/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa025/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa025/_thumb.webp"
+    },
+    {
+      "id": "xa026",
+      "name": "xa026",
+      "category": "小爱·双向扩",
+      "source": "single/26",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa026/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa026/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa026/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa026/_thumb.webp"
+    },
+    {
+      "id": "xa027",
+      "name": "xa027",
+      "category": "小爱·双向扩",
+      "source": "single/27",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa027/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa027/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa027/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa027/_thumb.webp"
+    },
+    {
+      "id": "xa028",
+      "name": "xa028",
+      "category": "小爱·居中扩",
+      "source": "single/28",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa028/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa028/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa028/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa028/_thumb.webp"
+    },
+    {
+      "id": "xa029",
+      "name": "xa029",
+      "category": "小爱·居中扩",
+      "source": "single/29",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa029/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa029/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa029/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa029/_thumb.webp"
+    },
+    {
+      "id": "xa030",
+      "name": "xa030",
+      "category": "小爱·居中扩",
+      "source": "single/30",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa030/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa030/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa030/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa030/_thumb.webp"
+    },
+    {
+      "id": "xa031",
+      "name": "xa031",
+      "category": "小爱·双向扩",
+      "source": "single/31",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa031/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa031/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa031/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        }
+      ],
+      "thumb": "cases/xa031/_thumb.webp"
+    },
+    {
+      "id": "xa032",
+      "name": "xa032",
+      "category": "小爱·居中扩",
+      "source": "single/32",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa032/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa032/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa032/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa032/_thumb.webp"
+    },
+    {
+      "id": "xa033",
+      "name": "xa033",
+      "category": "小爱·双向扩",
+      "source": "single/33",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa033/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa033/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.169548,
+            1.0,
+            0.660904
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa033/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.169548,
+            1.0,
+            0.660904
+          ]
+        }
+      ],
+      "thumb": "cases/xa033/_thumb.webp"
+    },
+    {
+      "id": "xa034",
+      "name": "xa034",
+      "category": "小爱·居中扩",
+      "source": "single/34",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa034/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa034/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa034/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa034/_thumb.webp"
+    },
+    {
+      "id": "xa035",
+      "name": "xa035",
+      "category": "小爱·非居中扩",
+      "source": "single/35",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa035/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa035/xiaoai-offline.webp",
+          "frame": [
+            0.046875,
+            0.162234,
+            0.78125,
+            0.768617
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa035/xiaoai-online.webp",
+          "frame": [
+            0.046875,
+            0.162234,
+            0.78125,
+            0.768617
+          ]
+        }
+      ],
+      "thumb": "cases/xa035/_thumb.webp"
+    },
+    {
+      "id": "xa036",
+      "name": "xa036",
+      "category": "小爱·非居中扩",
+      "source": "single/36",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa036/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa036/xiaoai-offline.webp",
+          "frame": [
+            0.049716,
+            0.06383,
+            0.778409,
+            0.770612
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa036/xiaoai-online.webp",
+          "frame": [
+            0.049716,
+            0.06383,
+            0.778409,
+            0.770612
+          ]
+        }
+      ],
+      "thumb": "cases/xa036/_thumb.webp"
+    },
+    {
+      "id": "xa037",
+      "name": "xa037",
+      "category": "小爱·居中扩",
+      "source": "single/37",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa037/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa037/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa037/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa037/_thumb.webp"
+    },
+    {
+      "id": "xa038",
+      "name": "xa038",
+      "category": "小爱·居中扩",
+      "source": "single/38",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa038/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa038/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.117021,
+            0.775568,
+            0.765957
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa038/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.117021,
+            0.775568,
+            0.765957
+          ]
+        }
+      ],
+      "thumb": "cases/xa038/_thumb.webp"
+    },
+    {
+      "id": "xa039",
+      "name": "xa039",
+      "category": "小爱·居中扩",
+      "source": "single/39",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa039/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa039/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa039/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa039/_thumb.webp"
+    },
+    {
+      "id": "xa040",
+      "name": "xa040",
+      "category": "小爱·居中扩",
+      "source": "single/40",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa040/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa040/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa040/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa040/_thumb.webp"
+    },
+    {
+      "id": "xa041",
+      "name": "xa041",
+      "category": "小爱·非居中扩",
+      "source": "single/41",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa041/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa041/xiaoai-offline.webp",
+          "frame": [
+            0.046875,
+            0.142952,
+            0.78267,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa041/xiaoai-online.webp",
+          "frame": [
+            0.046875,
+            0.142952,
+            0.78267,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa041/_thumb.webp"
+    },
+    {
+      "id": "xa042",
+      "name": "xa042",
+      "category": "小爱·双向扩",
+      "source": "single/42",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa042/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa042/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.169548,
+            1.0,
+            0.660904
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa042/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.169548,
+            1.0,
+            0.660904
+          ]
+        }
+      ],
+      "thumb": "cases/xa042/_thumb.webp"
+    },
+    {
+      "id": "xa043",
+      "name": "xa043",
+      "category": "小爱·双向扩",
+      "source": "single/43",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa043/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa043/xiaoai-offline.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa043/xiaoai-online.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa043/_thumb.webp"
+    },
+    {
+      "id": "xa044",
+      "name": "xa044",
+      "category": "小爱·双向扩",
+      "source": "single/44",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa044/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa044/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa044/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa044/_thumb.webp"
+    },
+    {
+      "id": "xa045",
+      "name": "xa045",
+      "category": "小爱·居中扩",
+      "source": "single/45",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa045/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa045/xiaoai-offline.webp",
+          "frame": [
+            0.113636,
+            0.117021,
+            0.774148,
+            0.766622
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa045/xiaoai-online.webp",
+          "frame": [
+            0.113636,
+            0.117021,
+            0.774148,
+            0.766622
+          ]
+        }
+      ],
+      "thumb": "cases/xa045/_thumb.webp"
+    },
+    {
+      "id": "xa046",
+      "name": "xa046",
+      "category": "小爱·居中扩",
+      "source": "single/46",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa046/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa046/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa046/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa046/_thumb.webp"
+    },
+    {
+      "id": "xa047",
+      "name": "xa047",
+      "category": "小爱·双向扩",
+      "source": "single/47",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa047/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa047/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.095745,
+            1.0,
+            0.809176
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa047/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.095745,
+            1.0,
+            0.809176
+          ]
+        }
+      ],
+      "thumb": "cases/xa047/_thumb.webp"
+    },
+    {
+      "id": "xa048",
+      "name": "xa048",
+      "category": "小爱·居中扩",
+      "source": "single/48",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa048/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa048/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa048/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa048/_thumb.webp"
+    },
+    {
+      "id": "xa049",
+      "name": "xa049",
+      "category": "小爱·非居中扩",
+      "source": "single/49",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa049/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa049/xiaoai-offline.webp",
+          "frame": [
+            0.100852,
+            0.24734,
+            0.693182,
+            0.688165
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa049/xiaoai-online.webp",
+          "frame": [
+            0.100852,
+            0.24734,
+            0.693182,
+            0.688165
+          ]
+        }
+      ],
+      "thumb": "cases/xa049/_thumb.webp"
+    },
+    {
+      "id": "xa050",
+      "name": "xa050",
+      "category": "小爱·居中扩",
+      "source": "single/50",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa050/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa050/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa050/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa050/_thumb.webp"
+    },
+    {
+      "id": "xa051",
+      "name": "xa051",
+      "category": "小爱·非居中扩",
+      "source": "single/51",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa051/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa051/xiaoai-offline.webp",
+          "frame": [
+            0.215909,
+            0.100399,
+            0.693182,
+            0.68484
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa051/xiaoai-online.webp",
+          "frame": [
+            0.215909,
+            0.100399,
+            0.693182,
+            0.68484
+          ]
+        }
+      ],
+      "thumb": "cases/xa051/_thumb.webp"
+    },
+    {
+      "id": "xa052",
+      "name": "xa052",
+      "category": "小爱·双向扩",
+      "source": "single/52",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa052/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa052/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.169548,
+            1.0,
+            0.660239
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa052/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.169548,
+            1.0,
+            0.660239
+          ]
+        }
+      ],
+      "thumb": "cases/xa052/_thumb.webp"
+    },
+    {
+      "id": "xa053",
+      "name": "xa053",
+      "category": "小爱·居中扩",
+      "source": "single/53",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa053/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa053/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa053/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa053/_thumb.webp"
+    },
+    {
+      "id": "xa054",
+      "name": "xa054",
+      "category": "小爱·居中扩",
+      "source": "single/54",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa054/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa054/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa054/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa054/_thumb.webp"
+    },
+    {
+      "id": "xa055",
+      "name": "xa055",
+      "category": "小爱·双向扩",
+      "source": "single/55",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa055/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa055/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa055/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa055/_thumb.webp"
+    },
+    {
+      "id": "xa056",
+      "name": "xa056",
+      "category": "小爱·非居中扩",
+      "source": "single/56",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa056/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa056/xiaoai-offline.webp",
+          "frame": [
+            0.089489,
+            0.180851,
+            0.684659,
+            0.683511
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa056/xiaoai-online.webp",
+          "frame": [
+            0.089489,
+            0.180851,
+            0.684659,
+            0.683511
+          ]
+        }
+      ],
+      "thumb": "cases/xa056/_thumb.webp"
+    },
+    {
+      "id": "xa057",
+      "name": "xa057",
+      "category": "小爱·居中扩",
+      "source": "single/57",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa057/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa057/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.117021,
+            0.775568,
+            0.766622
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa057/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.117021,
+            0.775568,
+            0.766622
+          ]
+        }
+      ],
+      "thumb": "cases/xa057/_thumb.webp"
+    },
+    {
+      "id": "xa058",
+      "name": "xa058",
+      "category": "小爱·居中扩",
+      "source": "single/58",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa058/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa058/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa058/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa058/_thumb.webp"
+    },
+    {
+      "id": "xa059",
+      "name": "xa059",
+      "category": "小爱·双向扩",
+      "source": "single/59",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa059/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa059/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.169548,
+            1.0,
+            0.660904
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa059/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.169548,
+            1.0,
+            0.660904
+          ]
+        }
+      ],
+      "thumb": "cases/xa059/_thumb.webp"
+    },
+    {
+      "id": "xa060",
+      "name": "xa060",
+      "category": "小爱·居中扩",
+      "source": "single/60",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa060/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa060/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa060/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa060/_thumb.webp"
+    },
+    {
+      "id": "xa061",
+      "name": "xa061",
+      "category": "小爱·居中扩",
+      "source": "single/61",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa061/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa061/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa061/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa061/_thumb.webp"
+    },
+    {
+      "id": "xa062",
+      "name": "xa062",
+      "category": "小爱·双向扩",
+      "source": "single/62",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa062/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa062/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa062/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        }
+      ],
+      "thumb": "cases/xa062/_thumb.webp"
+    },
+    {
+      "id": "xa063",
+      "name": "xa063",
+      "category": "小爱·非居中扩",
+      "source": "single/63",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa063/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa063/xiaoai-offline.webp",
+          "frame": [
+            0.059659,
+            0.063165,
+            0.78125,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa063/xiaoai-online.webp",
+          "frame": [
+            0.059659,
+            0.063165,
+            0.78125,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa063/_thumb.webp"
+    },
+    {
+      "id": "xa064",
+      "name": "xa064",
+      "category": "小爱·居中扩",
+      "source": "single/64",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa064/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa064/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa064/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa064/_thumb.webp"
+    },
+    {
+      "id": "xa065",
+      "name": "xa065",
+      "category": "小爱·非居中扩",
+      "source": "single/65",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa065/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa065/xiaoai-offline.webp",
+          "frame": [
+            0.06108,
+            0.144282,
+            0.77983,
+            0.769947
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa065/xiaoai-online.webp",
+          "frame": [
+            0.06108,
+            0.144282,
+            0.77983,
+            0.769947
+          ]
+        }
+      ],
+      "thumb": "cases/xa065/_thumb.webp"
+    },
+    {
+      "id": "xa066",
+      "name": "xa066",
+      "category": "小爱·双向扩",
+      "source": "single/66",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa066/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa066/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.170213,
+            1.0,
+            0.660239
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa066/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.170213,
+            1.0,
+            0.660239
+          ]
+        }
+      ],
+      "thumb": "cases/xa066/_thumb.webp"
+    },
+    {
+      "id": "xa067",
+      "name": "xa067",
+      "category": "小爱·居中扩",
+      "source": "single/67",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa067/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa067/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa067/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa067/_thumb.webp"
+    },
+    {
+      "id": "xa068",
+      "name": "xa068",
+      "category": "小爱·居中扩",
+      "source": "single/68",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa068/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa068/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa068/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa068/_thumb.webp"
+    },
+    {
+      "id": "xa069",
+      "name": "xa069",
+      "category": "小爱·双向扩",
+      "source": "single/69",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa069/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa069/xiaoai-offline.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa069/xiaoai-online.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa069/_thumb.webp"
+    },
+    {
+      "id": "xa070",
+      "name": "xa070",
+      "category": "小爱·非居中扩",
+      "source": "single/70",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa070/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa070/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.245346,
+            0.684659,
+            0.68484
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa070/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.245346,
+            0.684659,
+            0.68484
+          ]
+        }
+      ],
+      "thumb": "cases/xa070/_thumb.webp"
+    },
+    {
+      "id": "xa071",
+      "name": "xa071",
+      "category": "小爱·居中扩",
+      "source": "single/71",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa071/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa071/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa071/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa071/_thumb.webp"
+    },
+    {
+      "id": "xa072",
+      "name": "xa072",
+      "category": "小爱·非居中扩",
+      "source": "single/72",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa072/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa072/xiaoai-offline.webp",
+          "frame": [
+            0.044034,
+            0.06516,
+            0.78125,
+            0.769282
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa072/xiaoai-online.webp",
+          "frame": [
+            0.044034,
+            0.06516,
+            0.78125,
+            0.769282
+          ]
+        }
+      ],
+      "thumb": "cases/xa072/_thumb.webp"
+    },
+    {
+      "id": "xa073",
+      "name": "xa073",
+      "category": "小爱·非居中扩",
+      "source": "single/73",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa073/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa073/xiaoai-offline.webp",
+          "frame": [
+            0.181818,
+            0.233378,
+            0.68892,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa073/xiaoai-online.webp",
+          "frame": [
+            0.181818,
+            0.233378,
+            0.68892,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa073/_thumb.webp"
+    },
+    {
+      "id": "xa074",
+      "name": "xa074",
+      "category": "小爱·居中扩",
+      "source": "single/74",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa074/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa074/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa074/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa074/_thumb.webp"
+    },
+    {
+      "id": "xa075",
+      "name": "xa075",
+      "category": "小爱·居中扩",
+      "source": "single/75",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa075/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa075/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa075/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa075/_thumb.webp"
+    },
+    {
+      "id": "xa076",
+      "name": "xa076",
+      "category": "小爱·居中扩",
+      "source": "single/76",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa076/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa076/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa076/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa076/_thumb.webp"
+    },
+    {
+      "id": "xa077",
+      "name": "xa077",
+      "category": "小爱·居中扩",
+      "source": "single/77",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa077/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa077/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa077/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa077/_thumb.webp"
+    },
+    {
+      "id": "xa078",
+      "name": "xa078",
+      "category": "小爱·非居中扩",
+      "source": "single/78",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa078/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa078/xiaoai-offline.webp",
+          "frame": [
+            0.227273,
+            0.050532,
+            0.693182,
+            0.684176
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa078/xiaoai-online.webp",
+          "frame": [
+            0.227273,
+            0.050532,
+            0.693182,
+            0.684176
+          ]
+        }
+      ],
+      "thumb": "cases/xa078/_thumb.webp"
+    },
+    {
+      "id": "xa079",
+      "name": "xa079",
+      "category": "小爱·居中扩",
+      "source": "single/79",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa079/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa079/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa079/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa079/_thumb.webp"
+    },
+    {
+      "id": "xa080",
+      "name": "xa080",
+      "category": "小爱·居中扩",
+      "source": "single/80",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa080/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa080/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa080/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa080/_thumb.webp"
+    },
+    {
+      "id": "xa082",
+      "name": "xa082",
+      "category": "小爱·双向扩",
+      "source": "single/82",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa082/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa082/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa082/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        }
+      ],
+      "thumb": "cases/xa082/_thumb.webp"
+    },
+    {
+      "id": "xa083",
+      "name": "xa083",
+      "category": "小爱·非居中扩",
+      "source": "single/83",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa083/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa083/xiaoai-offline.webp",
+          "frame": [
+            0.25,
+            0.085106,
+            0.693182,
+            0.680851
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa083/xiaoai-online.webp",
+          "frame": [
+            0.25,
+            0.085106,
+            0.693182,
+            0.680851
+          ]
+        }
+      ],
+      "thumb": "cases/xa083/_thumb.webp"
+    },
+    {
+      "id": "xa084",
+      "name": "xa084",
+      "category": "小爱·双向扩",
+      "source": "single/84",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa084/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa084/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.170213,
+            1.0,
+            0.660239
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa084/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.170213,
+            1.0,
+            0.660239
+          ]
+        }
+      ],
+      "thumb": "cases/xa084/_thumb.webp"
+    },
+    {
+      "id": "xa085",
+      "name": "xa085",
+      "category": "小爱·居中扩",
+      "source": "single/85",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa085/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa085/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.683239,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa085/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.683239,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa085/_thumb.webp"
+    },
+    {
+      "id": "xa086",
+      "name": "xa086",
+      "category": "小爱·双向扩",
+      "source": "single/86",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa086/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa086/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa086/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa086/_thumb.webp"
+    },
+    {
+      "id": "xa087",
+      "name": "xa087",
+      "category": "小爱·居中扩",
+      "source": "single/87",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa087/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa087/xiaoai-offline.webp",
+          "frame": [
+            0.113636,
+            0.117021,
+            0.772727,
+            0.765957
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa087/xiaoai-online.webp",
+          "frame": [
+            0.113636,
+            0.117021,
+            0.772727,
+            0.765957
+          ]
+        }
+      ],
+      "thumb": "cases/xa087/_thumb.webp"
+    },
+    {
+      "id": "xa088",
+      "name": "xa088",
+      "category": "小爱·双向扩",
+      "source": "single/88",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa088/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa088/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa088/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa088/_thumb.webp"
+    },
+    {
+      "id": "xa090",
+      "name": "xa090",
+      "category": "小爱·双向扩",
+      "source": "single/90",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa090/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa090/xiaoai-offline.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa090/xiaoai-online.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa090/_thumb.webp"
+    },
+    {
+      "id": "xa091",
+      "name": "xa091",
+      "category": "小爱·双向扩",
+      "source": "single/91",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa091/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa091/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.170213,
+            1.0,
+            0.659574
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa091/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.170213,
+            1.0,
+            0.659574
+          ]
+        }
+      ],
+      "thumb": "cases/xa091/_thumb.webp"
+    },
+    {
+      "id": "xa092",
+      "name": "xa092",
+      "category": "小爱·居中扩",
+      "source": "single/92",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa092/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa092/xiaoai-offline.webp",
+          "frame": [
+            0.113636,
+            0.117021,
+            0.774148,
+            0.766622
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa092/xiaoai-online.webp",
+          "frame": [
+            0.113636,
+            0.117021,
+            0.774148,
+            0.766622
+          ]
+        }
+      ],
+      "thumb": "cases/xa092/_thumb.webp"
+    },
+    {
+      "id": "xa093",
+      "name": "xa093",
+      "category": "小爱·居中扩",
+      "source": "single/93",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa093/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa093/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa093/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa093/_thumb.webp"
+    },
+    {
+      "id": "xa094",
+      "name": "xa094",
+      "category": "小爱·居中扩",
+      "source": "single/94",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa094/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa094/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa094/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa094/_thumb.webp"
+    },
+    {
+      "id": "xa095",
+      "name": "xa095",
+      "category": "小爱·居中扩",
+      "source": "single/95",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa095/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa095/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.683239,
+            0.680851
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa095/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.683239,
+            0.680851
+          ]
+        }
+      ],
+      "thumb": "cases/xa095/_thumb.webp"
+    },
+    {
+      "id": "xa097",
+      "name": "xa097",
+      "category": "小爱·双向扩",
+      "source": "single/97",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa097/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa097/xiaoai-offline.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa097/xiaoai-online.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa097/_thumb.webp"
+    },
+    {
+      "id": "xa098",
+      "name": "xa098",
+      "category": "小爱·非居中扩",
+      "source": "single/98",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa098/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa098/xiaoai-offline.webp",
+          "frame": [
+            0.045455,
+            0.186835,
+            0.78125,
+            0.768617
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa098/xiaoai-online.webp",
+          "frame": [
+            0.045455,
+            0.186835,
+            0.78125,
+            0.768617
+          ]
+        }
+      ],
+      "thumb": "cases/xa098/_thumb.webp"
+    },
+    {
+      "id": "xa099",
+      "name": "xa099",
+      "category": "小爱·非居中扩",
+      "source": "single/99",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa099/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa099/xiaoai-offline.webp",
+          "frame": [
+            0.159091,
+            0.03258,
+            0.772727,
+            0.765957
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa099/xiaoai-online.webp",
+          "frame": [
+            0.159091,
+            0.03258,
+            0.772727,
+            0.765957
+          ]
+        }
+      ],
+      "thumb": "cases/xa099/_thumb.webp"
+    },
+    {
+      "id": "xa100",
+      "name": "xa100",
+      "category": "小爱·居中扩",
+      "source": "single/100",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa100/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa100/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa100/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa100/_thumb.webp"
+    },
+    {
+      "id": "xa101",
+      "name": "xa101",
+      "category": "小爱·居中扩",
+      "source": "single/101",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa101/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa101/xiaoai-offline.webp",
+          "frame": [
+            0.113636,
+            0.117021,
+            0.772727,
+            0.765957
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa101/xiaoai-online.webp",
+          "frame": [
+            0.113636,
+            0.117021,
+            0.772727,
+            0.765957
+          ]
+        }
+      ],
+      "thumb": "cases/xa101/_thumb.webp"
+    },
+    {
+      "id": "xa102",
+      "name": "xa102",
+      "category": "小爱·非居中扩",
+      "source": "single/102",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa102/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa102/xiaoai-offline.webp",
+          "frame": [
+            0.045455,
+            0.155585,
+            0.791193,
+            0.769947
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa102/xiaoai-online.webp",
+          "frame": [
+            0.045455,
+            0.155585,
+            0.791193,
+            0.769947
+          ]
+        }
+      ],
+      "thumb": "cases/xa102/_thumb.webp"
+    },
+    {
+      "id": "xa103",
+      "name": "xa103",
+      "category": "小爱·非居中扩",
+      "source": "single/103",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa103/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa103/xiaoai-offline.webp",
+          "frame": [
+            0.09375,
+            0.110372,
+            0.68892,
+            0.680851
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa103/xiaoai-online.webp",
+          "frame": [
+            0.09375,
+            0.110372,
+            0.68892,
+            0.680851
+          ]
+        }
+      ],
+      "thumb": "cases/xa103/_thumb.webp"
+    },
+    {
+      "id": "xa105",
+      "name": "xa105",
+      "category": "小爱·非居中扩",
+      "source": "single/105",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa105/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa105/xiaoai-offline.webp",
+          "frame": [
+            0.12642,
+            0.178856,
+            0.776989,
+            0.768617
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa105/xiaoai-online.webp",
+          "frame": [
+            0.12642,
+            0.178856,
+            0.776989,
+            0.768617
+          ]
+        }
+      ],
+      "thumb": "cases/xa105/_thumb.webp"
+    },
+    {
+      "id": "xa106",
+      "name": "xa106",
+      "category": "小爱·居中扩",
+      "source": "single/106",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa106/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa106/xiaoai-offline.webp",
+          "frame": [
+            0.159091,
+            0.159574,
+            0.681818,
+            0.680851
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa106/xiaoai-online.webp",
+          "frame": [
+            0.159091,
+            0.159574,
+            0.681818,
+            0.680851
+          ]
+        }
+      ],
+      "thumb": "cases/xa106/_thumb.webp"
+    },
+    {
+      "id": "xa109",
+      "name": "xa109",
+      "category": "小爱·非居中扩",
+      "source": "single/109",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa109/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa109/xiaoai-offline.webp",
+          "frame": [
+            0.142045,
+            0.059176,
+            0.778409,
+            0.768617
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa109/xiaoai-online.webp",
+          "frame": [
+            0.142045,
+            0.059176,
+            0.778409,
+            0.768617
+          ]
+        }
+      ],
+      "thumb": "cases/xa109/_thumb.webp"
+    },
+    {
+      "id": "xa110",
+      "name": "xa110",
+      "category": "小爱·双向扩",
+      "source": "single/110",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa110/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa110/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa110/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa110/_thumb.webp"
+    },
+    {
+      "id": "xa111",
+      "name": "xa111",
+      "category": "小爱·居中扩",
+      "source": "single/111",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa111/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa111/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.117021,
+            0.775568,
+            0.766622
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa111/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.117021,
+            0.775568,
+            0.766622
+          ]
+        }
+      ],
+      "thumb": "cases/xa111/_thumb.webp"
+    },
+    {
+      "id": "xa112",
+      "name": "xa112",
+      "category": "小爱·居中扩",
+      "source": "single/112",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa112/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa112/xiaoai-offline.webp",
+          "frame": [
+            0.113636,
+            0.117021,
+            0.772727,
+            0.765957
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa112/xiaoai-online.webp",
+          "frame": [
+            0.113636,
+            0.117021,
+            0.772727,
+            0.765957
+          ]
+        }
+      ],
+      "thumb": "cases/xa112/_thumb.webp"
+    },
+    {
+      "id": "xa113",
+      "name": "xa113",
+      "category": "小爱·居中扩",
+      "source": "single/113",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa113/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa113/xiaoai-offline.webp",
+          "frame": [
+            0.159091,
+            0.338431,
+            0.683239,
+            0.50266
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa113/xiaoai-online.webp",
+          "frame": [
+            0.159091,
+            0.338431,
+            0.683239,
+            0.50266
+          ]
+        }
+      ],
+      "thumb": "cases/xa113/_thumb.webp"
+    },
+    {
+      "id": "xa114",
+      "name": "xa114",
+      "category": "小爱·居中扩",
+      "source": "single/114",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa114/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa114/xiaoai-offline.webp",
+          "frame": [
+            0.159091,
+            0.159574,
+            0.681818,
+            0.680851
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa114/xiaoai-online.webp",
+          "frame": [
+            0.159091,
+            0.159574,
+            0.681818,
+            0.680851
+          ]
+        }
+      ],
+      "thumb": "cases/xa114/_thumb.webp"
+    },
+    {
+      "id": "xa115",
+      "name": "xa115",
+      "category": "小爱·居中扩",
+      "source": "single/115",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa115/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa115/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa115/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa115/_thumb.webp"
+    },
+    {
+      "id": "xa116",
+      "name": "xa116",
+      "category": "小爱·双向扩",
+      "source": "single/116",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa116/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa116/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa116/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa116/_thumb.webp"
+    },
+    {
+      "id": "xa117",
+      "name": "xa117",
+      "category": "小爱·非居中扩",
+      "source": "single/117",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa117/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa117/xiaoai-offline.webp",
+          "frame": [
+            0.237216,
+            0.236037,
+            0.684659,
+            0.683511
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa117/xiaoai-online.webp",
+          "frame": [
+            0.237216,
+            0.236037,
+            0.684659,
+            0.683511
+          ]
+        }
+      ],
+      "thumb": "cases/xa117/_thumb.webp"
+    },
+    {
+      "id": "xa118",
+      "name": "xa118",
+      "category": "小爱·居中扩",
+      "source": "single/118",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa118/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa118/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa118/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa118/_thumb.webp"
+    },
+    {
+      "id": "xa120",
+      "name": "xa120",
+      "category": "小爱·居中扩",
+      "source": "single/120",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa120/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa120/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.117021,
+            0.775568,
+            0.765957
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa120/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.117021,
+            0.775568,
+            0.765957
+          ]
+        }
+      ],
+      "thumb": "cases/xa120/_thumb.webp"
+    },
+    {
+      "id": "xa121",
+      "name": "xa121",
+      "category": "小爱·双向扩",
+      "source": "single/121",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa121/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa121/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.169548,
+            1.0,
+            0.660904
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa121/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.169548,
+            1.0,
+            0.660904
+          ]
+        }
+      ],
+      "thumb": "cases/xa121/_thumb.webp"
+    },
+    {
+      "id": "xa122",
+      "name": "xa122",
+      "category": "小爱·居中扩",
+      "source": "single/122",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa122/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa122/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa122/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa122/_thumb.webp"
+    },
+    {
+      "id": "xa123",
+      "name": "xa123",
+      "category": "小爱·居中扩",
+      "source": "single/123",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa123/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa123/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.117021,
+            0.775568,
+            0.765957
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa123/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.117021,
+            0.775568,
+            0.765957
+          ]
+        }
+      ],
+      "thumb": "cases/xa123/_thumb.webp"
+    },
+    {
+      "id": "xa124",
+      "name": "xa124",
+      "category": "小爱·非居中扩",
+      "source": "single/124",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa124/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa124/xiaoai-offline.webp",
+          "frame": [
+            0.089489,
+            0.200133,
+            0.683239,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa124/xiaoai-online.webp",
+          "frame": [
+            0.089489,
+            0.200133,
+            0.683239,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa124/_thumb.webp"
+    },
+    {
+      "id": "xa125",
+      "name": "xa125",
+      "category": "小爱·双向扩",
+      "source": "single/125",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa125/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa125/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.809176
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa125/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.809176
+          ]
+        }
+      ],
+      "thumb": "cases/xa125/_thumb.webp"
+    },
+    {
+      "id": "xa126",
+      "name": "xa126",
+      "category": "小爱·双向扩",
+      "source": "single/126",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa126/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa126/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.169548,
+            1.0,
+            0.660904
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa126/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.169548,
+            1.0,
+            0.660904
+          ]
+        }
+      ],
+      "thumb": "cases/xa126/_thumb.webp"
+    },
+    {
+      "id": "xa127",
+      "name": "xa127",
+      "category": "小爱·居中扩",
+      "source": "single/127",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa127/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa127/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa127/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa127/_thumb.webp"
+    },
+    {
+      "id": "xa128",
+      "name": "xa128",
+      "category": "小爱·居中扩",
+      "source": "single/128",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa128/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa128/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa128/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa128/_thumb.webp"
+    },
+    {
+      "id": "xa129",
+      "name": "xa129",
+      "category": "小爱·非居中扩",
+      "source": "single/129",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa129/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa129/xiaoai-offline.webp",
+          "frame": [
+            0.079545,
+            0.273271,
+            0.691761,
+            0.683511
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa129/xiaoai-online.webp",
+          "frame": [
+            0.079545,
+            0.273271,
+            0.691761,
+            0.683511
+          ]
+        }
+      ],
+      "thumb": "cases/xa129/_thumb.webp"
+    },
+    {
+      "id": "xa130",
+      "name": "xa130",
+      "category": "小爱·居中扩",
+      "source": "single/130",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa130/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa130/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.117021,
+            0.775568,
+            0.766622
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa130/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.117021,
+            0.775568,
+            0.766622
+          ]
+        }
+      ],
+      "thumb": "cases/xa130/_thumb.webp"
+    },
+    {
+      "id": "xa131",
+      "name": "xa131",
+      "category": "小爱·居中扩",
+      "source": "single/131",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa131/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa131/xiaoai-offline.webp",
+          "frame": [
+            0.159091,
+            0.116356,
+            0.728693,
+            0.704122
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa131/xiaoai-online.webp",
+          "frame": [
+            0.159091,
+            0.116356,
+            0.728693,
+            0.704122
+          ]
+        }
+      ],
+      "thumb": "cases/xa131/_thumb.webp"
+    },
+    {
+      "id": "xa132",
+      "name": "xa132",
+      "category": "小爱·居中扩",
+      "source": "single/132",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa132/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa132/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa132/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa132/_thumb.webp"
+    },
+    {
+      "id": "xa133",
+      "name": "xa133",
+      "category": "小爱·居中扩",
+      "source": "single/133",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa133/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa133/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa133/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa133/_thumb.webp"
+    },
+    {
+      "id": "xa134",
+      "name": "xa134",
+      "category": "小爱·居中扩",
+      "source": "single/134",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa134/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa134/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa134/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa134/_thumb.webp"
+    },
+    {
+      "id": "xa135",
+      "name": "xa135",
+      "category": "小爱·居中扩",
+      "source": "single/135",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa135/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa135/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.683239,
+            0.680851
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa135/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.683239,
+            0.680851
+          ]
+        }
+      ],
+      "thumb": "cases/xa135/_thumb.webp"
+    },
+    {
+      "id": "xa136",
+      "name": "xa136",
+      "category": "小爱·非居中扩",
+      "source": "single/136",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa136/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa136/xiaoai-offline.webp",
+          "frame": [
+            0.171875,
+            0.111037,
+            0.691761,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa136/xiaoai-online.webp",
+          "frame": [
+            0.171875,
+            0.111037,
+            0.691761,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa136/_thumb.webp"
+    },
+    {
+      "id": "xa137",
+      "name": "xa137",
+      "category": "小爱·非居中扩",
+      "source": "single/137",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa137/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa137/xiaoai-offline.webp",
+          "frame": [
+            0.058239,
+            0.142952,
+            0.690341,
+            0.68484
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa137/xiaoai-online.webp",
+          "frame": [
+            0.058239,
+            0.142952,
+            0.690341,
+            0.68484
+          ]
+        }
+      ],
+      "thumb": "cases/xa137/_thumb.webp"
+    },
+    {
+      "id": "xa138",
+      "name": "xa138",
+      "category": "小爱·非居中扩",
+      "source": "single/138",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa138/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa138/xiaoai-offline.webp",
+          "frame": [
+            0.044034,
+            0.077793,
+            0.778409,
+            0.768617
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa138/xiaoai-online.webp",
+          "frame": [
+            0.044034,
+            0.077793,
+            0.778409,
+            0.768617
+          ]
+        }
+      ],
+      "thumb": "cases/xa138/_thumb.webp"
+    },
+    {
+      "id": "xa139",
+      "name": "xa139",
+      "category": "小爱·双向扩",
+      "source": "single/139",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa139/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa139/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa139/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa139/_thumb.webp"
+    },
+    {
+      "id": "xa140",
+      "name": "xa140",
+      "category": "小爱·居中扩",
+      "source": "single/140",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa140/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa140/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa140/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa140/_thumb.webp"
+    },
+    {
+      "id": "xa141",
+      "name": "xa141",
+      "category": "小爱·双向扩",
+      "source": "single/141",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa141/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa141/xiaoai-offline.webp",
+          "frame": [
+            0.159091,
+            0.0,
+            0.681818,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa141/xiaoai-online.webp",
+          "frame": [
+            0.159091,
+            0.0,
+            0.681818,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa141/_thumb.webp"
+    },
+    {
+      "id": "xa142",
+      "name": "xa142",
+      "category": "小爱·双向扩",
+      "source": "single/142",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa142/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa142/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa142/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa142/_thumb.webp"
+    },
+    {
+      "id": "xa143",
+      "name": "xa143",
+      "category": "小爱·居中扩",
+      "source": "single/143",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa143/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa143/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.680851
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa143/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.680851
+          ]
+        }
+      ],
+      "thumb": "cases/xa143/_thumb.webp"
+    },
+    {
+      "id": "xa144",
+      "name": "xa144",
+      "category": "小爱·非居中扩",
+      "source": "single/144",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa144/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa144/xiaoai-offline.webp",
+          "frame": [
+            0.204545,
+            0.256649,
+            0.703125,
+            0.685505
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa144/xiaoai-online.webp",
+          "frame": [
+            0.204545,
+            0.256649,
+            0.703125,
+            0.685505
+          ]
+        }
+      ],
+      "thumb": "cases/xa144/_thumb.webp"
+    },
+    {
+      "id": "xa145",
+      "name": "xa145",
+      "category": "小爱·居中扩",
+      "source": "single/145",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa145/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa145/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.683239,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa145/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.683239,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa145/_thumb.webp"
+    },
+    {
+      "id": "xa146",
+      "name": "xa146",
+      "category": "小爱·非居中扩",
+      "source": "single/146",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa146/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa146/xiaoai-offline.webp",
+          "frame": [
+            0.046875,
+            0.049867,
+            0.77983,
+            0.769282
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa146/xiaoai-online.webp",
+          "frame": [
+            0.046875,
+            0.049867,
+            0.77983,
+            0.769282
+          ]
+        }
+      ],
+      "thumb": "cases/xa146/_thumb.webp"
+    },
+    {
+      "id": "xa147",
+      "name": "xa147",
+      "category": "小爱·居中扩",
+      "source": "single/147",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa147/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa147/xiaoai-offline.webp",
+          "frame": [
+            0.159091,
+            0.159574,
+            0.681818,
+            0.680851
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa147/xiaoai-online.webp",
+          "frame": [
+            0.159091,
+            0.159574,
+            0.681818,
+            0.680851
+          ]
+        }
+      ],
+      "thumb": "cases/xa147/_thumb.webp"
+    },
+    {
+      "id": "xa148",
+      "name": "xa148",
+      "category": "小爱·双向扩",
+      "source": "single/148",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa148/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa148/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.095745,
+            1.0,
+            0.809176
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa148/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.095745,
+            1.0,
+            0.809176
+          ]
+        }
+      ],
+      "thumb": "cases/xa148/_thumb.webp"
+    },
+    {
+      "id": "xa149",
+      "name": "xa149",
+      "category": "小爱·双向扩",
+      "source": "single/149",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa149/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa149/xiaoai-offline.webp",
+          "frame": [
+            0.159091,
+            0.0,
+            0.683239,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa149/xiaoai-online.webp",
+          "frame": [
+            0.159091,
+            0.0,
+            0.683239,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa149/_thumb.webp"
+    },
+    {
+      "id": "xa150",
+      "name": "xa150",
+      "category": "小爱·居中扩",
+      "source": "single/150",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa150/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa150/xiaoai-offline.webp",
+          "frame": [
+            0.159091,
+            0.159574,
+            0.683239,
+            0.680851
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa150/xiaoai-online.webp",
+          "frame": [
+            0.159091,
+            0.159574,
+            0.683239,
+            0.680851
+          ]
+        }
+      ],
+      "thumb": "cases/xa150/_thumb.webp"
+    },
+    {
+      "id": "xa151",
+      "name": "xa151",
+      "category": "小爱·居中扩",
+      "source": "single/151",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa151/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa151/xiaoai-offline.webp",
+          "frame": [
+            0.113636,
+            0.116356,
+            0.774148,
+            0.766622
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa151/xiaoai-online.webp",
+          "frame": [
+            0.113636,
+            0.116356,
+            0.774148,
+            0.766622
+          ]
+        }
+      ],
+      "thumb": "cases/xa151/_thumb.webp"
+    },
+    {
+      "id": "xa152",
+      "name": "xa152",
+      "category": "小爱·居中扩",
+      "source": "single/152",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa152/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa152/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa152/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa152/_thumb.webp"
+    },
+    {
+      "id": "xa153",
+      "name": "xa153",
+      "category": "小爱·非居中扩",
+      "source": "single/153",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa153/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa153/xiaoai-offline.webp",
+          "frame": [
+            0.083807,
+            0.224734,
+            0.68892,
+            0.68484
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa153/xiaoai-online.webp",
+          "frame": [
+            0.083807,
+            0.224734,
+            0.68892,
+            0.68484
+          ]
+        }
+      ],
+      "thumb": "cases/xa153/_thumb.webp"
+    },
+    {
+      "id": "xa154",
+      "name": "xa154",
+      "category": "小爱·居中扩",
+      "source": "single/154",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa154/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa154/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa154/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa154/_thumb.webp"
+    },
+    {
+      "id": "xa155",
+      "name": "xa155",
+      "category": "小爱·双向扩",
+      "source": "single/155",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa155/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa155/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa155/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa155/_thumb.webp"
+    },
+    {
+      "id": "xa156",
+      "name": "xa156",
+      "category": "小爱·双向扩",
+      "source": "single/156",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa156/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa156/xiaoai-offline.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa156/xiaoai-online.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa156/_thumb.webp"
+    },
+    {
+      "id": "xa157",
+      "name": "xa157",
+      "category": "小爱·非居中扩",
+      "source": "single/157",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa157/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa157/xiaoai-offline.webp",
+          "frame": [
+            0.044034,
+            0.152926,
+            0.775568,
+            0.766622
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa157/xiaoai-online.webp",
+          "frame": [
+            0.044034,
+            0.152926,
+            0.775568,
+            0.766622
+          ]
+        }
+      ],
+      "thumb": "cases/xa157/_thumb.webp"
+    },
+    {
+      "id": "xa158",
+      "name": "xa158",
+      "category": "小爱·居中扩",
+      "source": "single/158",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa158/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa158/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.680851
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa158/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.159574,
+            0.684659,
+            0.680851
+          ]
+        }
+      ],
+      "thumb": "cases/xa158/_thumb.webp"
+    },
+    {
+      "id": "xa159",
+      "name": "xa159",
+      "category": "小爱·非居中扩",
+      "source": "single/159",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa159/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa159/xiaoai-offline.webp",
+          "frame": [
+            0.227273,
+            0.233378,
+            0.683239,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa159/xiaoai-online.webp",
+          "frame": [
+            0.227273,
+            0.233378,
+            0.683239,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa159/_thumb.webp"
+    },
+    {
+      "id": "xa160",
+      "name": "xa160",
+      "category": "小爱·居中扩",
+      "source": "single/160",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa160/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa160/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.117021,
+            0.775568,
+            0.766622
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa160/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.117021,
+            0.775568,
+            0.766622
+          ]
+        }
+      ],
+      "thumb": "cases/xa160/_thumb.webp"
+    },
+    {
+      "id": "xa161",
+      "name": "xa161",
+      "category": "小爱·非居中扩",
+      "source": "single/161",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa161/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa161/xiaoai-offline.webp",
+          "frame": [
+            0.173295,
+            0.164894,
+            0.78267,
+            0.767952
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa161/xiaoai-online.webp",
+          "frame": [
+            0.173295,
+            0.164894,
+            0.78267,
+            0.767952
+          ]
+        }
+      ],
+      "thumb": "cases/xa161/_thumb.webp"
+    },
+    {
+      "id": "xa162",
+      "name": "xa162",
+      "category": "小爱·双向扩",
+      "source": "single/162",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa162/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa162/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa162/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        }
+      ],
+      "thumb": "cases/xa162/_thumb.webp"
+    },
+    {
+      "id": "xa163",
+      "name": "xa163",
+      "category": "小爱·居中扩",
+      "source": "single/163",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa163/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa163/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa163/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa163/_thumb.webp"
+    },
+    {
+      "id": "xa164",
+      "name": "xa164",
+      "category": "小爱·非居中扩",
+      "source": "single/164",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa164/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa164/xiaoai-offline.webp",
+          "frame": [
+            0.136364,
+            0.06516,
+            0.78125,
+            0.767952
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa164/xiaoai-online.webp",
+          "frame": [
+            0.136364,
+            0.06516,
+            0.78125,
+            0.767952
+          ]
+        }
+      ],
+      "thumb": "cases/xa164/_thumb.webp"
+    },
+    {
+      "id": "xa165",
+      "name": "xa165",
+      "category": "小爱·居中扩",
+      "source": "single/165",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa165/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa165/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa165/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa165/_thumb.webp"
+    },
+    {
+      "id": "xa166",
+      "name": "xa166",
+      "category": "小爱·非居中扩",
+      "source": "single/166",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa166/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa166/xiaoai-offline.webp",
+          "frame": [
+            0.078125,
+            0.139628,
+            0.684659,
+            0.68484
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa166/xiaoai-online.webp",
+          "frame": [
+            0.078125,
+            0.139628,
+            0.684659,
+            0.68484
+          ]
+        }
+      ],
+      "thumb": "cases/xa166/_thumb.webp"
+    },
+    {
+      "id": "xa167",
+      "name": "xa167",
+      "category": "小爱·双向扩",
+      "source": "single/167",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa167/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa167/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa167/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa167/_thumb.webp"
+    },
+    {
+      "id": "xa169",
+      "name": "xa169",
+      "category": "小爱·非居中扩",
+      "source": "single/169",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa169/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa169/xiaoai-offline.webp",
+          "frame": [
+            0.136364,
+            0.149601,
+            0.78267,
+            0.767952
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa169/xiaoai-online.webp",
+          "frame": [
+            0.136364,
+            0.149601,
+            0.78267,
+            0.767952
+          ]
+        }
+      ],
+      "thumb": "cases/xa169/_thumb.webp"
+    },
+    {
+      "id": "xa170",
+      "name": "xa170",
+      "category": "小爱·居中扩",
+      "source": "single/170",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa170/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa170/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa170/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa170/_thumb.webp"
+    },
+    {
+      "id": "xa172",
+      "name": "xa172",
+      "category": "小爱·双向扩",
+      "source": "single/172",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa172/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa172/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa172/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        }
+      ],
+      "thumb": "cases/xa172/_thumb.webp"
+    },
+    {
+      "id": "xa173",
+      "name": "xa173",
+      "category": "小爱·非居中扩",
+      "source": "single/173",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa173/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa173/xiaoai-offline.webp",
+          "frame": [
+            0.227273,
+            0.206782,
+            0.694602,
+            0.683511
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa173/xiaoai-online.webp",
+          "frame": [
+            0.227273,
+            0.206782,
+            0.694602,
+            0.683511
+          ]
+        }
+      ],
+      "thumb": "cases/xa173/_thumb.webp"
+    },
+    {
+      "id": "xa174",
+      "name": "xa174",
+      "category": "小爱·居中扩",
+      "source": "single/174",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa174/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa174/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa174/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa174/_thumb.webp"
+    },
+    {
+      "id": "xa175",
+      "name": "xa175",
+      "category": "小爱·双向扩",
+      "source": "single/175",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa175/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa175/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa175/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        }
+      ],
+      "thumb": "cases/xa175/_thumb.webp"
+    },
+    {
+      "id": "xa176",
+      "name": "xa176",
+      "category": "小爱·居中扩",
+      "source": "single/176",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa176/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa176/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.766622
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa176/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.766622
+          ]
+        }
+      ],
+      "thumb": "cases/xa176/_thumb.webp"
+    },
+    {
+      "id": "xa177",
+      "name": "xa177",
+      "category": "小爱·居中扩",
+      "source": "single/177",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa177/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa177/xiaoai-offline.webp",
+          "frame": [
+            0.159091,
+            0.159574,
+            0.683239,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa177/xiaoai-online.webp",
+          "frame": [
+            0.159091,
+            0.159574,
+            0.683239,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa177/_thumb.webp"
+    },
+    {
+      "id": "xa178",
+      "name": "xa178",
+      "category": "小爱·居中扩",
+      "source": "single/178",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa178/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa178/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa178/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa178/_thumb.webp"
+    },
+    {
+      "id": "xa179",
+      "name": "xa179",
+      "category": "小爱·居中扩",
+      "source": "single/179",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa179/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa179/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.681516
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa179/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.681516
+          ]
+        }
+      ],
+      "thumb": "cases/xa179/_thumb.webp"
+    },
+    {
+      "id": "xa180",
+      "name": "xa180",
+      "category": "小爱·双向扩",
+      "source": "single/180",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa180/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa180/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa180/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.09508,
+            1.0,
+            0.80984
+          ]
+        }
+      ],
+      "thumb": "cases/xa180/_thumb.webp"
+    },
+    {
+      "id": "xa181",
+      "name": "xa181",
+      "category": "小爱·非居中扩",
+      "source": "single/181",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa181/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa181/xiaoai-offline.webp",
+          "frame": [
+            0.170455,
+            0.035239,
+            0.6875,
+            0.683511
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa181/xiaoai-online.webp",
+          "frame": [
+            0.170455,
+            0.035239,
+            0.6875,
+            0.683511
+          ]
+        }
+      ],
+      "thumb": "cases/xa181/_thumb.webp"
+    },
+    {
+      "id": "xa182",
+      "name": "xa182",
+      "category": "小爱·非居中扩",
+      "source": "single/182",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa182/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa182/xiaoai-offline.webp",
+          "frame": [
+            0.115057,
+            0.020612,
+            0.78125,
+            0.771941
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa182/xiaoai-online.webp",
+          "frame": [
+            0.115057,
+            0.020612,
+            0.78125,
+            0.771941
+          ]
+        }
+      ],
+      "thumb": "cases/xa182/_thumb.webp"
+    },
+    {
+      "id": "xa183",
+      "name": "xa183",
+      "category": "小爱·双向扩",
+      "source": "single/183",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa183/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa183/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa183/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa183/_thumb.webp"
+    },
+    {
+      "id": "xa184",
+      "name": "xa184",
+      "category": "小爱·双向扩",
+      "source": "single/184",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa184/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa184/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa184/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.0,
+            0.684659,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa184/_thumb.webp"
+    },
+    {
+      "id": "xa186",
+      "name": "xa186",
+      "category": "小爱·居中扩",
+      "source": "single/186",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa186/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa186/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa186/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa186/_thumb.webp"
+    },
+    {
+      "id": "xa187",
+      "name": "xa187",
+      "category": "小爱·居中扩",
+      "source": "single/187",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa187/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa187/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.766622
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa187/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.766622
+          ]
+        }
+      ],
+      "thumb": "cases/xa187/_thumb.webp"
+    },
+    {
+      "id": "xa188",
+      "name": "xa188",
+      "category": "小爱·居中扩",
+      "source": "single/188",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa188/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa188/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa188/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa188/_thumb.webp"
+    },
+    {
+      "id": "xa189",
+      "name": "xa189",
+      "category": "小爱·居中扩",
+      "source": "single/189",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa189/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa189/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.766622
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa189/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.766622
+          ]
+        }
+      ],
+      "thumb": "cases/xa189/_thumb.webp"
+    },
+    {
+      "id": "xa190",
+      "name": "xa190",
+      "category": "小爱·双向扩",
+      "source": "single/190",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa190/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa190/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.095745,
+            1.0,
+            0.808511
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa190/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.095745,
+            1.0,
+            0.808511
+          ]
+        }
+      ],
+      "thumb": "cases/xa190/_thumb.webp"
+    },
+    {
+      "id": "xa191",
+      "name": "xa191",
+      "category": "小爱·双向扩",
+      "source": "single/191",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa191/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa191/xiaoai-offline.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa191/xiaoai-online.webp",
+          "frame": [
+            0.089489,
+            0.0,
+            0.821023,
+            1.0
+          ]
+        }
+      ],
+      "thumb": "cases/xa191/_thumb.webp"
+    },
+    {
+      "id": "xa192",
+      "name": "xa192",
+      "category": "小爱·居中扩",
+      "source": "single/192",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa192/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa192/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa192/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa192/_thumb.webp"
+    },
+    {
+      "id": "xa193",
+      "name": "xa193",
+      "category": "小爱·居中扩",
+      "source": "single/193",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa193/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa193/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.766622
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa193/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.766622
+          ]
+        }
+      ],
+      "thumb": "cases/xa193/_thumb.webp"
+    },
+    {
+      "id": "xa194",
+      "name": "xa194",
+      "category": "小爱·非居中扩",
+      "source": "single/194",
+      "tags": [
+        "小爱·非居中扩"
+      ],
+      "original": "cases/xa194/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa194/xiaoai-offline.webp",
+          "frame": [
+            0.068182,
+            0.244681,
+            0.701705,
+            0.686835
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa194/xiaoai-online.webp",
+          "frame": [
+            0.068182,
+            0.244681,
+            0.701705,
+            0.686835
+          ]
+        }
+      ],
+      "thumb": "cases/xa194/_thumb.webp"
+    },
+    {
+      "id": "xa195",
+      "name": "xa195",
+      "category": "小爱·居中扩",
+      "source": "single/195",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa195/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa195/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa195/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa195/_thumb.webp"
+    },
+    {
+      "id": "xa196",
+      "name": "xa196",
+      "category": "小爱·居中扩",
+      "source": "single/196",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa196/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa196/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa196/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa196/_thumb.webp"
+    },
+    {
+      "id": "xa197",
+      "name": "xa197",
+      "category": "小爱·居中扩",
+      "source": "single/197",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa197/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa197/xiaoai-offline.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa197/xiaoai-online.webp",
+          "frame": [
+            0.112216,
+            0.116356,
+            0.775568,
+            0.767287
+          ]
+        }
+      ],
+      "thumb": "cases/xa197/_thumb.webp"
+    },
+    {
+      "id": "xa198",
+      "name": "xa198",
+      "category": "小爱·居中扩",
+      "source": "single/198",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa198/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa198/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa198/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa198/_thumb.webp"
+    },
+    {
+      "id": "xa199",
+      "name": "xa199",
+      "category": "小爱·双向扩",
+      "source": "single/199",
+      "tags": [
+        "小爱·双向扩"
+      ],
+      "original": "cases/xa199/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa199/xiaoai-offline.webp",
+          "frame": [
+            0.0,
+            0.169548,
+            1.0,
+            0.660904
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa199/xiaoai-online.webp",
+          "frame": [
+            0.0,
+            0.169548,
+            1.0,
+            0.660904
+          ]
+        }
+      ],
+      "thumb": "cases/xa199/_thumb.webp"
+    },
+    {
+      "id": "xa200",
+      "name": "xa200",
+      "category": "小爱·居中扩",
+      "source": "single/200",
+      "tags": [
+        "小爱·居中扩"
+      ],
+      "original": "cases/xa200/original.webp",
+      "results": [
+        {
+          "model": "xiaoai-offline",
+          "file": "cases/xa200/xiaoai-offline.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        },
+        {
+          "model": "xiaoai-online",
+          "file": "cases/xa200/xiaoai-online.webp",
+          "frame": [
+            0.15767,
+            0.15891,
+            0.684659,
+            0.682181
+          ]
+        }
+      ],
+      "thumb": "cases/xa200/_thumb.webp"
     }
   ]
 }
